@@ -1,5 +1,5 @@
-(lang dune 3.8)
-(using coq 0.8)
+(lang dune 3.21)
+(using rocq 0.11)
 
 (name rocq-print-assumptions-json)
 
@@ -22,5 +22,4 @@
   (dune :build)
   (ppx_optcomp :build)
   (rocq-core (or (>= 9.0) (= dev)))
-  (coq-core (or (>= 9.0) (= dev)))
   (rocq-stdlib :with-test)))
