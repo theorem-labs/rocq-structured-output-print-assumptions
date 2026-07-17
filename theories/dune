@@ -1,4 +1,4 @@
-(coq.theory
+(rocq.theory
  (name PrintAssumptionsJSON)
  (package rocq-print-assumptions-json)
  (plugins rocq-print-assumptions-json.plugin))
